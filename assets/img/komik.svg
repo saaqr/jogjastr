@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420">
+  <rect x="10" y="10" width="300" height="400" rx="18" fill="#a7b0d6"/>
+  <text x="160" y="70" text-anchor="middle" font-family="Crimson Pro, serif" font-size="22" fill="#1c1b1f">KOMIK</text>
+  <g>
+    <rect x="40" y="120" width="110" height="80" rx="10" fill="#fff"/>
+    <rect x="170" y="120" width="110" height="80" rx="10" fill="#fff"/>
+    <rect x="40" y="220" width="110" height="80" rx="10" fill="#fff"/>
+    <rect x="170" y="220" width="110" height="80" rx="10" fill="#fff"/>
+  </g>
+  <g stroke="#1c1b1f" stroke-width="3" stroke-linecap="round">
+    <path d="M85 140h20M75 160h60"/>
+    <path d="M215 140h20M205 160h60"/>
+    <path d="M85 240h20M75 260h60"/>
+    <path d="M215 240h20M205 260h60"/>
+  </g>
+</svg>
